@@ -334,7 +334,7 @@ const iphonePrices: any = {
   "13": { prime: 129, orig: 169, battery: 69, back: 89, glas: 79, cam: 69, camglas: 79 },
   "13 Pro": { prime: 179, orig: 219, battery: 79, back: 99, glas: 89, cam: 69, camglas: 89 },
   "13 Pro Max": { prime: 189, orig: 229, battery: 79, back: 99, glas: 99, cam: 69, camglas: 89 },
-  "14": { prime: 129, orig: 149, battery: 79, back: 89, glas: 79, cam: 69, camglas: 79 },
+  "14": { prime: 129, orig: 149, battery: 89, back: 89, glas: 79, cam: 69, camglas: 79 },
   "14 Plus": { prime: 189, orig: 189, battery: 89, back: 229, glas: 129, cam: 139, camglas: 69 },
   "14 Pro": { prime: 229, orig: 299, battery: 89, back: 229, glas: 159, cam: 189, camglas: 69 },
   "14 Pro Max": { prime: 229, orig: 359, battery: 109, back: 299, glas: 99, cam: 69, camglas: 99 },
