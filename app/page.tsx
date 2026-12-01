@@ -762,7 +762,7 @@ const iphonePrices: any = {
                <div className="space-y-3">
   <div className="flex justify-between">
     <span className="font-semibold text-slate-800">Montag - Samstag</span>
-    <span className="text-slate-800 font-semibold">11:00 - 19:30</span>
+    <span className="text-slate-800 font-semibold">11:00 - 18:00</span>
   </div>
 </div>
               </CardContent>
@@ -1280,7 +1280,7 @@ const iphonePrices: any = {
               <div className="space-y-2 text-gray-400 text-sm">
                 <p>Pallastraße 25, 10781 Berlin</p>
                 <p>Telefon: 03023535168</p>
-                <p>Mo-Sa: 11-19:30</p>
+                <p>Mo-Sa: 11-18:00</p>
                 <p>So: Geschlossen</p>
                 <p>info@dailyphone.de</p>
               </div>
