@@ -1008,15 +1008,15 @@ const iphonePrices: any = {
                 <div className="bg-gradient-to-br from-[#87CEEB] to-[#6BB6D6] p-4 rounded-full w-20 h-20 mx-auto mb-4 shadow-lg">
                   <Smartphone className="h-12 w-12 text-slate-800 mx-auto" />
                 </div>
-                <CardTitle className="text-slate-800">iPhone Reparaturen</CardTitle>
-                <CardDescription className="text-base text-gray-700 font-medium">Alle iPhone Modelle</CardDescription>
+                <CardTitle className="text-slate-800">Handy Reparaturen</CardTitle>
+                <CardDescription className="text-base text-gray-700 font-medium">Alle Handy Modelle</CardDescription>
               </CardHeader>
               <CardContent>
                 <ul className="text-sm text-gray-600 space-y-2">
-                  <li>• Display: ab 89€</li>
-                  <li>• Akku: ab 59€</li>
-                  <li>• Rückglas: ab 79€</li>
-                  <li>• Kamera: ab 99€</li>
+                  <li>• Display: ab 69€</li>
+                  <li>• Akku: ab 49€</li>
+                  <li>• Rückglas: ab 69€</li>
+                  <li>• Kamera: ab 59€</li>
                 </ul>
               </CardContent>
             </Card>
